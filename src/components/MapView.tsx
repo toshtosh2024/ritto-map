@@ -9,7 +9,7 @@ import { useSpots } from '../hooks/useSpots'
 import type { Spot } from '../types'
 import CompareSlider from './CompareSlider'
 import LocateButton from './LocateButton'
-import SpotSheet from './SpotSheet'
+import SpotSheet, { sheetTransitionMs, type SheetStage } from './SpotSheet'
 import Toast from './Toast'
 
 const modernLayer = MODERN_LAYERS[0]
@@ -27,7 +27,6 @@ type MapViewProps = {
 export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
   const frameRef = useRef<HTMLDivElement>(null)
   const containerRef = useRef<HTMLDivElement>(null)
-  const sheetRef = useRef<HTMLElement>(null)
   const mapRef = useRef<L.Map | null>(null)
   const markersRef = useRef(new Map<string, L.Marker>())
   const [ratio, setRatio] = useState(0.5)
@@ -37,8 +36,10 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
   const dismissToast = useCallback(() => setFailedLayerId(null), [])
   const spotsState = useSpots()
   const spots = spotsState.status === 'ready' ? spotsState.spots : emptySpots
-  const [selectedSpotId, setSelectedSpotId] = useState<string | null>(null)
-  const selectedSpot = spots.find(({ id }) => id === selectedSpotId)
+  const [sheet, setSheet] = useState<{ spotId: string; closing: boolean; restoreFocus: boolean } | null>(null)
+  const [sheetStage, setSheetStage] = useState<SheetStage>(1)
+  const sheetSpot = spots.find(({ id }) => id === sheet?.spotId)
+  const selectedSpotId = sheet?.closing ? null : sheet?.spotId
   const [spotsErrorDismissed, setSpotsErrorDismissed] = useState(false)
   const dismissSpotsError = useCallback(() => setSpotsErrorDismissed(true), [])
   const { status: locationStatus, position, error: locationError, start, stop } = useGeolocation()
@@ -66,12 +67,36 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
     }
   }
 
-  const closeSpot = useCallback(() => {
-    if (selectedSpotId) {
-      markersRef.current.get(selectedSpotId)?.getElement()?.focus({ preventScroll: true })
+  const closeSpot = useCallback((restoreFocus = true) => {
+    setSheet((current) => current && !current.closing ? { ...current, closing: true, restoreFocus } : current)
+  }, [])
+
+  const finishClosing = useCallback(() => {
+    if (!sheet?.closing) return
+    setSheet((current) => current === sheet ? null : current)
+    setSheetStage(1)
+    if (sheet.restoreFocus) {
+      markersRef.current.get(sheet.spotId)?.getElement()?.focus({ preventScroll: true })
     }
-    setSelectedSpotId(null)
-  }, [selectedSpotId])
+  }, [sheet])
+
+  const alignSpot = useCallback((spot: Spot, height: number, onlyIfCovered: boolean) => {
+    const map = mapRef.current
+    if (!map) return
+
+    const pin: L.LatLngTuple = [spot.lat, spot.lng]
+    const mapHeight = map.getSize().y
+    const visibleHeight = mapHeight - height
+    if (onlyIfCovered && map.latLngToContainerPoint(pin).y + markerSize * 0.6 <= visibleHeight) return
+
+    // Place the pin in the upper part of the map visible above the sheet.
+    const offset = mapHeight / 2 - visibleHeight * 0.35
+    const center = map.project(pin).add([0, offset])
+    map.panTo(map.unproject(center), {
+      animate: !window.matchMedia('(prefers-reduced-motion: reduce)').matches,
+      duration: sheetTransitionMs / 1000,
+    })
+  }, [])
 
   const updateClip = useCallback(() => {
     const map = mapRef.current
@@ -115,7 +140,7 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
 
     mapRef.current = map
     map.on(clipEvents, updateClip)
-    const closeSpotOnMapClick = () => setSelectedSpotId(null)
+    const closeSpotOnMapClick = () => closeSpot(false)
     const stopFollowingOnDrag = () => setFollowing(false)
     map.on('click', closeSpotOnMapClick)
     map.on('dragstart', stopFollowingOnDrag)
@@ -133,7 +158,7 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
       mapRef.current = null
       locationLayers.current = null
     }
-  }, [updateClip])
+  }, [closeSpot, updateClip])
 
   useLayoutEffect(() => {
     const map = mapRef.current
@@ -234,7 +259,10 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
           iconSize: [markerSize, markerSize],
         }),
       })
-      marker.on('click', () => setSelectedSpotId(spot.id)).addTo(map)
+      marker.on('click', () => {
+        setSheet((current) => current?.spotId === spot.id && !current.closing
+          ? current : { spotId: spot.id, closing: false, restoreFocus: false })
+      }).addTo(map)
       marker.getElement()?.setAttribute('aria-label', spot.name)
       markers.set(spot.id, marker)
     }
@@ -258,38 +286,13 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
     })
   }, [spots, selectedSpotId])
 
-  useLayoutEffect(() => {
-    const frame = frameRef.current
-    const sheet = sheetRef.current
-    const map = mapRef.current
-    if (!selectedSpot || !frame || !sheet || !map) return
-
-    const updateSheetHeight = () => {
-      frame.style.setProperty('--spot-sheet-height', `${frame.clientHeight - sheet.offsetTop}px`)
-    }
-    updateSheetHeight()
-    const observer = new ResizeObserver(updateSheetHeight)
-    observer.observe(sheet)
-    observer.observe(frame)
-
-    // Place the pin in the upper part of the map visible above the sheet.
-    const offset = map.getSize().y / 2 - sheet.offsetTop * 0.35
-    const center = map.project([selectedSpot.lat, selectedSpot.lng]).add([0, offset])
-    map.panTo(map.unproject(center), { animate: false })
-
-    return () => {
-      observer.disconnect()
-      frame.style.removeProperty('--spot-sheet-height')
-    }
-  }, [selectedSpot])
-
   useEffect(() => {
     const map = mapRef.current
     if (map) onMapReady?.(map)
   }, [onMapReady])
 
   return (
-    <div ref={frameRef} className={selectedSpot ? 'map-frame map-frame--spot-open' : 'map-frame'}>
+    <div ref={frameRef} className="map-frame">
       <div ref={containerRef} className="map-view" />
       {locateControl && createPortal(<LocateButton status={locateStatus} onClick={handleLocateClick} />, locateControl)}
       <CompareSlider
@@ -298,7 +301,18 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
         historyLabel={historyLayer.shortLabel}
         modernLabel={modernLayer.shortLabel}
       />
-      {selectedSpot && <SpotSheet key={selectedSpot.id} spot={selectedSpot} onClose={closeSpot} ref={sheetRef} />}
+      {sheetSpot && sheet && (
+        <SpotSheet
+          spot={sheetSpot}
+          frameRef={frameRef}
+          stage={sheetStage}
+          closing={sheet.closing}
+          onStageChange={setSheetStage}
+          onAlign={alignSpot}
+          onClose={closeSpot}
+          onClosed={finishClosing}
+        />
+      )}
       {locationError && locationError !== dismissedLocationError ? (
         <Toast key="location-error" message={locationError.message} onDismiss={dismissLocationError} />
       ) : spotsState.status === 'error' && !spotsErrorDismissed ? (
