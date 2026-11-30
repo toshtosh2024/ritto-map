@@ -1,6 +1,7 @@
 export type TileLayerDef = {
   id: string
   label: string
+  selectorLabel?: string
   shortLabel: string
   url: string
   attribution: string
@@ -71,6 +72,7 @@ export const HISTORY_LAYERS: TileLayerDef[] = [
   {
     id: 'gsi-ort_old10',
     label: '空中写真 1961–1969（地理院）',
+    selectorLabel: '空中写真 1961–1969',
     shortLabel: '空中写真',
     url: `${gsiTiles}/ort_old10/{z}/{x}/{y}.png`,
     attribution: `${gsiAttribution}（空中写真 1961–1969）`,

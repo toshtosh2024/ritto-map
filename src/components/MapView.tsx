@@ -1,11 +1,14 @@
 import L from 'leaflet'
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import 'leaflet/dist/leaflet.css'
 import { MODERN_LAYERS, type TileLayerDef } from '../config/layers'
 import { spotCategories } from '../config/spotCategories'
+import { useGeolocation } from '../hooks/useGeolocation'
 import { useSpots } from '../hooks/useSpots'
 import type { Spot } from '../types'
 import CompareSlider from './CompareSlider'
+import LocateButton from './LocateButton'
 import SpotSheet from './SpotSheet'
 import Toast from './Toast'
 
@@ -38,6 +41,30 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
   const selectedSpot = spots.find(({ id }) => id === selectedSpotId)
   const [spotsErrorDismissed, setSpotsErrorDismissed] = useState(false)
   const dismissSpotsError = useCallback(() => setSpotsErrorDismissed(true), [])
+  const { status: locationStatus, position, error: locationError, start, stop } = useGeolocation()
+  const [locateControl, setLocateControl] = useState<HTMLDivElement | null>(null)
+  const [following, setFollowing] = useState(false)
+  const needsInitialView = useRef(true)
+  const locationLayers = useRef<{ dot: L.CircleMarker; accuracy: L.Circle } | null>(null)
+  const [dismissedLocationError, setDismissedLocationError] = useState(locationError)
+  const dismissLocationError = useCallback(() => setDismissedLocationError(locationError), [locationError])
+
+  const locateStatus = locationStatus === 'active'
+    ? following ? 'following' : 'tracking'
+    : locationStatus === 'locating' ? 'locating' : 'idle'
+
+  function handleLocateClick() {
+    if (locateStatus === 'idle') {
+      needsInitialView.current = true
+      setFollowing(true)
+      start()
+    } else if (locateStatus === 'tracking') {
+      setFollowing(true)
+    } else {
+      setFollowing(false)
+      stop()
+    }
+  }
 
   const closeSpot = useCallback(() => {
     if (selectedSpotId) {
@@ -70,6 +97,12 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
     })
 
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>')
+    const controlContainer = document.createElement('div')
+    L.DomEvent.disableClickPropagation(controlContainer)
+    const control = new L.Control({ position: 'bottomright' })
+    control.onAdd = () => controlContainer
+    control.addTo(map)
+    setLocateControl(controlContainer)
     const historyPane = map.createPane('historyPane')
     historyPane.style.zIndex = '250'
 
@@ -83,7 +116,9 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
     mapRef.current = map
     map.on(clipEvents, updateClip)
     const closeSpotOnMapClick = () => setSelectedSpotId(null)
+    const stopFollowingOnDrag = () => setFollowing(false)
     map.on('click', closeSpotOnMapClick)
+    map.on('dragstart', stopFollowingOnDrag)
     updateClip()
 
     const resizeObserver = new ResizeObserver(() => map.invalidateSize())
@@ -93,10 +128,61 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
       resizeObserver.disconnect()
       map.off(clipEvents, updateClip)
       map.off('click', closeSpotOnMapClick)
+      map.off('dragstart', stopFollowingOnDrag)
       map.remove()
       mapRef.current = null
+      locationLayers.current = null
     }
   }, [updateClip])
+
+  useLayoutEffect(() => {
+    const map = mapRef.current
+    if (!map) return
+
+    const layers = locationLayers.current
+    if (!position) {
+      layers?.dot.remove()
+      layers?.accuracy.remove()
+      locationLayers.current = null
+      return
+    }
+
+    const latLng: L.LatLngTuple = [position.lat, position.lng]
+    if (layers) {
+      layers.dot.setLatLng(latLng)
+      layers.accuracy.setLatLng(latLng).setRadius(position.accuracy)
+    } else {
+      const accuracy = L.circle(latLng, {
+        radius: position.accuracy,
+        color: '#236dc4',
+        weight: 1,
+        fillOpacity: 0.15,
+        interactive: false,
+      }).addTo(map)
+      const dot = L.circleMarker(latLng, {
+        radius: 7,
+        color: '#fff',
+        weight: 2,
+        fillColor: '#236dc4',
+        fillOpacity: 1,
+        interactive: false,
+      }).addTo(map)
+      locationLayers.current = { dot, accuracy }
+    }
+  }, [position])
+
+  useLayoutEffect(() => {
+    const map = mapRef.current
+    if (!map || !following || !position) return
+
+    const latLng: L.LatLngTuple = [position.lat, position.lng]
+    if (needsInitialView.current) {
+      needsInitialView.current = false
+      map.setView(latLng, Math.max(map.getZoom(), 16), { animate: false })
+    } else {
+      map.panTo(latLng, { animate: false })
+    }
+  }, [following, position])
 
   useLayoutEffect(() => {
     ratioRef.current = ratio
@@ -205,6 +291,7 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
   return (
     <div ref={frameRef} className={selectedSpot ? 'map-frame map-frame--spot-open' : 'map-frame'}>
       <div ref={containerRef} className="map-view" />
+      {locateControl && createPortal(<LocateButton status={locateStatus} onClick={handleLocateClick} />, locateControl)}
       <CompareSlider
         ratio={ratio}
         onRatioChange={setRatio}
@@ -212,7 +299,9 @@ export default function MapView({ historyLayer, onMapReady }: MapViewProps) {
         modernLabel={modernLayer.shortLabel}
       />
       {selectedSpot && <SpotSheet key={selectedSpot.id} spot={selectedSpot} onClose={closeSpot} ref={sheetRef} />}
-      {spotsState.status === 'error' && !spotsErrorDismissed ? (
+      {locationError && locationError !== dismissedLocationError ? (
+        <Toast key="location-error" message={locationError.message} onDismiss={dismissLocationError} />
+      ) : spotsState.status === 'error' && !spotsErrorDismissed ? (
         <Toast key="spots-error" message={spotsErrorMessage} onDismiss={dismissSpotsError} />
       ) : failedLayerId && (
         <Toast key={failedLayerId} message={historyErrorMessage} onDismiss={dismissToast} />

@@ -13,8 +13,8 @@ export default function EraSelector({ value, onChange }: EraSelectorProps) {
       value={value}
       onChange={(event) => onChange(event.currentTarget.value)}
     >
-      {HISTORY_LAYERS.map(({ id, label }) => (
-        <option key={id} value={id}>{label}</option>
+      {HISTORY_LAYERS.map(({ id, label, selectorLabel }) => (
+        <option key={id} value={id}>{selectorLabel ?? label}</option>
       ))}
     </select>
   )

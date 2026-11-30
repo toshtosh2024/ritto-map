@@ -1,4 +1,4 @@
-import { useEffect, useId, type Ref } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, type Ref } from 'react'
 import { spotCategories } from '../config/spotCategories'
 import type { Spot } from '../types'
 import ShopInfo from './ShopInfo'
@@ -11,6 +11,11 @@ type SpotSheetProps = {
 
 export default function SpotSheet({ spot, onClose, ref }: SpotSheetProps) {
   const titleId = useId()
+  const closeRef = useRef<HTMLButtonElement>(null)
+
+  useLayoutEffect(() => {
+    closeRef.current?.focus({ preventScroll: true })
+  }, [])
 
   useEffect(() => {
     function handleKeyDown(event: KeyboardEvent) {
@@ -28,7 +33,7 @@ export default function SpotSheet({ spot, onClose, ref }: SpotSheetProps) {
           <h2 id={titleId}>{spot.name}</h2>
           <p className="spot-kana">{spot.kana}</p>
         </div>
-        <button autoFocus type="button" className="spot-close" aria-label="閉じる" onClick={onClose}>
+        <button ref={closeRef} type="button" className="spot-close" aria-label="閉じる" onClick={onClose}>
           <span aria-hidden="true">×</span>
         </button>
       </header>
