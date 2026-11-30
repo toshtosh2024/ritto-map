@@ -14,7 +14,7 @@
 
 | 項目 | 採用 | 備考 |
 |---|---|---|
-| ビルド | Vite + React + TypeScript | `base: '/ritto-konjakumap/'` |
+| ビルド | Vite + React + TypeScript | `base: '/ritto-map/'` |
 | 地図 | Leaflet 1.9.x（素のLeafletを `useRef`/`useEffect` で包む） | 比較スワイプでペインを直接clipするため、react-leafletは使わない |
 | ホスティング | GitHub Pages（GitHub Actionsでビルド・デプロイ） | HTTPSなのでGeolocation APIが使える |
 | データ | `public/data/spots.json` を実行時に `fetch` | `import.meta.env.BASE_URL` 基準で読む |
@@ -164,7 +164,7 @@ export const HISTORY_LAYERS: TileLayerDef[];  // omi-2man（既定）, omi-00, o
 ## 5. ディレクトリ構成（予定）
 
 ```
-ritto-konjakumap/
+ritto-map/   （ローカル作業ディレクトリ名は ritto-konjakumap）
 ├─ .github/workflows/deploy.yml
 ├─ docs/design.md
 ├─ public/
@@ -186,7 +186,7 @@ ritto-konjakumap/
 │     ├─ InfoModal.tsx
 │     └─ Toast.tsx
 ├─ index.html
-├─ vite.config.ts            # base: '/ritto-konjakumap/'
+├─ vite.config.ts            # base: '/ritto-map/'
 └─ README.md
 ```
 
@@ -196,12 +196,12 @@ ritto-konjakumap/
 
 | # | タスク | 内容 | 受け入れ条件 |
 |---|---|---|---|
-| T1 | 雛形 | Vite+React+TS、leaflet導入、base設定、全画面の地理院地図（手原中心）、モバイル用CSS、ヘッダー | build成功。`dist/index.html` のアセットパスが `/ritto-konjakumap/` で始まる |
+| T1 | 雛形 | Vite+React+TS、leaflet導入、base設定、全画面の地理院地図（手原中心）、モバイル用CSS、ヘッダー | build成功。`dist/index.html` のアセットパスが `/ritto-map/` で始まる |
 | T2 | 歴史地図と比較スライダー | `layers.ts`、年代セレクタ、歴史paneのclip、ドラッグ可能な境界ハンドル、クレジット常時表示 | ズーム・パン・リサイズ後もclipがずれない。ハンドル操作で地図がパンしない |
 | T3 | スポット | `spots.json`（4.2の8件）、型、読み込みと検証、divIconマーカー、詳細シート、ショップ欄、ダミーSVG写真 | 手原醤油跡地にだけ販売商品・営業情報欄が出る。JSONを壊しても画面が落ちない |
 | T4 | GPS | `useGeolocation`（watchPosition/clearWatch）、現在地マーカー＋精度円、追従モード、エラートースト、情報モーダル | 位置情報を外部に送るコードがない。ボタンを押すまで許可を求めない |
 | T5 | デプロイ構成 | GitHub Actions（checkout → setup-node → npm ci → build → upload-pages-artifact → deploy-pages）、README | workflowの構文が正しい。READMEに起動方法・データ編集方法・クレジットがある |
-| T6 | 公開（指揮側） | GitHubリポジトリ作成・push・Pages（build_type=workflow）有効化・公開URL確認 | `https://toshtosh2024.github.io/ritto-konjakumap/` が200で開き、JSとJSONが読み込める |
+| T6 | 公開（指揮側） | GitHubリポジトリ作成・push・Pages（build_type=workflow）有効化・公開URL確認 | `https://toshtosh2024.github.io/ritto-map/` が200で開き、JSとJSONが読み込める |
 
 ### レビュー観点
 - 要件1〜5と制約（APIキーなし・位置情報を送信しない）を満たしているか
