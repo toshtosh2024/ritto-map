@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <title>鈎の陣跡（永正寺） 古写真（ダミー）</title>
+  <rect width="640" height="480" fill="#e7d3aa"/>
+  <rect x="18" y="18" width="604" height="444" rx="8" fill="none" stroke="#947650" stroke-width="2"/>
+  <rect x="35" y="35" width="570" height="301" rx="3" fill="#d6b98b"/>
+  <circle cx="504" cy="101" r="30" fill="#e6c99a"/>
+  <path d="M35 212 143 121l71 54 112-57 82 59 82-42 115 78v123H35z" fill="#c6a477"/>
+  <path d="M35 257q124-32 246-1t324-2v82H35z" fill="#b8986c"/>
+  <g>
+    <path d="M86 246q39-50 102-56l41 56zm325 0 45-64q49 21 97 64z" fill="#ad8c64"/>
+    <path d="M168 248v-81h305v81z" fill="#876043"/>
+    <path d="M139 171q50-27 89-65h184q40 38 90 65zm77-58 49-29h110l49 29z" fill="#503723"/>
+    <path d="M206 185h54v51h-54zm87 0h54v63h-54zm87 0h54v51h-54z" fill="#cda975"/>
+    <path d="M151 250h338v12H151zM184 268h270v9H184z" fill="#735339"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" fill="#503824">
+    <text x="320" y="394" font-size="31" font-weight="bold">鈎の陣跡（永正寺）</text>
+    <text x="320" y="434" font-size="21">古写真（ダミー）</text>
+  </g>
+</svg>

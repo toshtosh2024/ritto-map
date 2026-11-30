@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <title>目川立場跡（田楽茶屋） 古写真（ダミー）</title>
+  <rect width="640" height="480" fill="#e7d3aa"/>
+  <rect x="18" y="18" width="604" height="444" rx="8" fill="none" stroke="#947650" stroke-width="2"/>
+  <rect x="35" y="35" width="570" height="301" rx="3" fill="#d6b98b"/>
+  <circle cx="504" cy="101" r="30" fill="#e6c99a"/>
+  <path d="M35 212 143 121l71 54 112-57 82 59 82-42 115 78v123H35z" fill="#c6a477"/>
+  <path d="M35 257q124-32 246-1t324-2v82H35z" fill="#b8986c"/>
+  <g>
+    <path d="M105 247q27-35 67-55l57 55m204 0 52-66q45 24 69 66" fill="#ae8a5f"/>
+    <path d="M159 245v-88h304v88z" fill="#b38a60"/>
+    <path d="m130 172 71-67h220l67 67z" fill="#593c28"/>
+    <path d="M190 180h232v60H190z" fill="#745039"/>
+    <path d="M211 181h49v45h-49zm65 0h49v45h-49zm65 0h49v45h-49z" fill="#d3b487"/>
+    <path d="M176 235h260v12H176zM192 247v23h12v-23m201 0v23h12v-23" fill="#644631"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" fill="#503824">
+    <text x="320" y="394" font-size="31" font-weight="bold">目川立場跡（田楽茶屋）</text>
+    <text x="320" y="434" font-size="21">古写真（ダミー）</text>
+  </g>
+</svg>

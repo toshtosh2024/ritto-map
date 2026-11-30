@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <title>JR手原駅 古写真（ダミー）</title>
+  <rect width="640" height="480" fill="#e7d3aa"/>
+  <rect x="18" y="18" width="604" height="444" rx="8" fill="none" stroke="#947650" stroke-width="2"/>
+  <rect x="35" y="35" width="570" height="301" rx="3" fill="#d6b98b"/>
+  <circle cx="504" cy="101" r="30" fill="#e6c99a"/>
+  <path d="M35 212 143 121l71 54 112-57 82 59 82-42 115 78v123H35z" fill="#c6a477"/>
+  <path d="M35 257q124-32 246-1t324-2v82H35z" fill="#b8986c"/>
+  <g>
+    <path d="M99 259h438v17H99zM131 245v-94h371v94z" fill="#79583f"/>
+    <path d="m113 160 52-56h303l52 56zM250 108l70-39 70 39z" fill="#473322"/>
+    <path d="M270 148v-43h100v43z" fill="#6b4c36"/>
+    <path d="M289 174h62v71h-62zM158 178h82v44h-82zM400 178h74v44h-74z" fill="#d8ba87"/>
+    <path d="M103 288h435m-428 13h426" stroke="#745a3c" stroke-width="4"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" fill="#503824">
+    <text x="320" y="394" font-size="31" font-weight="bold">JR手原駅</text>
+    <text x="320" y="434" font-size="21">古写真（ダミー）</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <title>旧東海道 手原の町並み 古写真（ダミー）</title>
+  <rect width="640" height="480" fill="#e7d3aa"/>
+  <rect x="18" y="18" width="604" height="444" rx="8" fill="none" stroke="#947650" stroke-width="2"/>
+  <rect x="35" y="35" width="570" height="301" rx="3" fill="#d6b98b"/>
+  <circle cx="504" cy="101" r="30" fill="#e6c99a"/>
+  <path d="M35 212 143 121l71 54 112-57 82 59 82-42 115 78v123H35z" fill="#c6a477"/>
+  <path d="M35 257q124-32 246-1t324-2v82H35z" fill="#b8986c"/>
+  <g>
+    <path d="M55 261V160h173v101m-8 0V122h212v139m-5 0V171h152v90" fill="#805c40"/>
+    <path d="m36 175 38-61h131l42 61zm160-39 48-52h163l46 52zm212 49 34-53h120l38 53z" fill="#513824"/>
+    <path d="M82 204h108v53H82zm168-41h149v94H250zm204 41h98v53h-98z" fill="#c6a370"/>
+    <path d="M104 208v45m24-45v45m24-45v45m24-45v45m98-87v87m26-87v87m26-87v87m26-87v87m26-87v87m101-45v45m25-45v45m25-45v45" stroke="#61452f" stroke-width="6"/>
+  </g>
+  <g text-anchor="middle" font-family="sans-serif" fill="#503824">
+    <text x="320" y="394" font-size="31" font-weight="bold">旧東海道 手原の町並み</text>
+    <text x="320" y="434" font-size="21">古写真（ダミー）</text>
+  </g>
+</svg>
