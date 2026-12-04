@@ -18,8 +18,9 @@
 ### 旧東海道 手原の町並み（`tehara-machinami`）
 
 - 栗東歴史民俗博物館 手原駅開業100周年記念展チラシ（PDF） https://www.city.ritto.lg.jp/hakubutsukan/teharaeki_kaigyou_100.pdf : 地名「手孕村」と手孕伝説、『源平布引滝』
-- 栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF） https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf : 手原の国登録有形文化財4件と登録年月日
+- 栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF） https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf : 手原の国登録有形文化財4件
 - 栗東市文化財保存活用地域計画 本編（PDF） https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf : ストーリー「東海道と中山道」の構成要素（表7-13）
+- チーム調査メモ（東大FSチームの現地調査・聞き取り） : 手原駅から草津宿まで約5km・石部宿まで約5.5km、沿道にトイレ・休憩場所・自動販売機が少ないこと（実地観察）
 
 ### 手原稲荷神社（`tehara-inari`）
 
@@ -35,8 +36,9 @@
 
 ### 手原醤油跡地（`tehara-shoyu`）
 
-- チーム調査メモ（東大FSチームの現地調査・聞き取り） : 醤油の醸造・販売、廃業、現在は販売していないこと、跡地の活用を模索中であること
+- チーム調査メモ（東大FSチームの現地調査・聞き取り） : 醤油の醸造・販売、廃業、現在は販売していないこと、NPO法人くらすむ滋賀と連携して街道沿いの観光拠点としての活用が検討されていること
 - 栗東市観光協会「国指定史跡を核とした地域一帯の歴史文化資産有効活用推進プロジェクト」（PDF） https://www.u-tokyo.ac.jp/content/400284148.pdf : 「手原醤油跡」の写真掲載
+- NPO法人くらすむ滋賀「ほっこり庵」 https://kurasumu-shiga.org/hokkorian/ : 空家を活かしたまちづくりに取り組むNPOであること、田楽茶屋 ほっこり庵の運営
 - 栗東市文化財保存活用地域計画 本編（PDF） https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf : 栗東でかつて酒・醤油などが盛んに生産されていたこと
 
 ### 鈎の陣跡（永正寺）（`magari-jin`）
@@ -59,8 +61,9 @@
 
 - 広報りっとう 2024年3月号「史跡旧和中散本舗」 https://www.city.ritto.lg.jp/koho/2403/031_1.html : 和中散、小休み本陣、国史跡の指定理由、春・秋の特別公開（期間中は予約なし）、予約申込制
 - 広報りっとう 2019年5月号「旧和中散本舗特別公開」 https://www.city.ritto.lg.jp/koho/1905/051_1.html : 「ぜさい」の本舗、ふだんは予約制、現在も住居であること
-- 栗東市「史跡旧和中散本舗大角家住宅の人車製薬機が機械遺産に認定」 https://www.city.ritto.lg.jp/soshiki/kyoiku/sports_bunka/bunkazai/13762.html : 元禄年間の建築、天保2年の製薬機
-- 栗東市「史跡旧和中散本舗・名勝大角氏庭園保存活用計画」第1章（PDF） https://www.city.ritto.lg.jp/material/files/group/55/wachuusannkeikaku1shou.pdf : 徳川家康の伝承、明治天皇の御小休と明治天皇聖蹟としての史跡指定（1933年）、予約制での見学と特別公開
+- 栗東市「史跡旧和中散本舗大角家住宅の人車製薬機が機械遺産に認定」 https://www.city.ritto.lg.jp/soshiki/kyoiku/sports_bunka/bunkazai/13762.html : 元禄年間の建築、天保2年の製薬機、令和5年8月7日に日本機械学会の「機械遺産」（第119号）に認定
+- 栗東市「史跡旧和中散本舗・名勝大角氏庭園保存活用計画」第1章（PDF） https://www.city.ritto.lg.jp/material/files/group/55/wachuusannkeikaku1shou.pdf : 徳川家康の伝承、明治天皇の御小休と明治天皇聖蹟としての史跡指定（1933年）、所有者による日々の管理、予約制での見学と特別公開
+- チーム調査メモ（東大FSチームの現地調査・聞き取り） : 現在も大角家が暮らす住宅で、維持管理を所有者が担っていることが、見学を予約制・特別公開に限っている理由であること
 - 栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF） https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf : 史跡（昭和24年7月13日）、重要文化財（昭和29年3月20日）、名勝（平成13年1月29日）
 - 文化庁 国指定文化財等データベース「大角家住宅」 https://kunishitei.bunka.go.jp/bsys/maindetails/102/1435
 - 栗東市観光協会「旧和中散本舗」 https://www.ritto-kanko.com/spot/detail/?id=2 : 予約制、問い合わせ先
