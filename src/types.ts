@@ -5,6 +5,14 @@ export type Photo = {
   caption: string
   year: string
   credit: string
+  license?: string
+  licenseUrl?: string
+  sourceUrl?: string
+}
+
+export type Link = {
+  label: string
+  url: string
 }
 
 export type Product = {
@@ -35,6 +43,8 @@ export type Spot = {
   description: string
   photos: Photo[]
   isDummy: boolean
+  links?: Link[]
+  sources?: Link[]
   shop?: Shop
 }
 

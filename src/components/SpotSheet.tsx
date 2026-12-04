@@ -291,11 +291,36 @@ export default function SpotSheet({
         {spot.photos.map((photo) => (
           <figure className="spot-photo" key={photo.src}>
             <img src={`${import.meta.env.BASE_URL}${photo.src}`} alt={photo.caption} />
-            <figcaption>{[photo.caption, photo.year, photo.credit].filter(Boolean).join(' · ')}</figcaption>
+            <figcaption>
+              {[photo.caption, photo.year, photo.credit].filter(Boolean).join(' · ')}
+              {photo.license && (
+                <>
+                  {' · '}
+                  {photo.licenseUrl
+                    ? <a href={photo.licenseUrl} target="_blank" rel="noopener noreferrer">{photo.license}</a>
+                    : photo.license}
+                </>
+              )}
+              {photo.sourceUrl && (
+                <>
+                  {' · '}
+                  <a href={photo.sourceUrl} target="_blank" rel="noopener noreferrer">出典</a>
+                </>
+              )}
+            </figcaption>
           </figure>
         ))}
         <p className="spot-summary">{spot.summary}</p>
         <p>{spot.description}</p>
+        {spot.links && spot.links.length > 0 && (
+          <ul className="spot-links">
+            {spot.links.map((link) => (
+              <li key={link.url}>
+                <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+              </li>
+            ))}
+          </ul>
+        )}
         {spot.shop && <ShopInfo shop={spot.shop} />}
       </div>
     </section>

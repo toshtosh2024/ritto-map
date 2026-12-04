@@ -157,8 +157,14 @@ body {
   padding-inline-start: 1.5rem;
 }
 
-.info-modal a {
+.info-modal a,
+.spot-sheet-body a {
   color: #145ba3;
+}
+
+.spot-links {
+  margin: 0 0 0.75rem;
+  padding-inline-start: 1.25rem;
 }
 
 .map-area {

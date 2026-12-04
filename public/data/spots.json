@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "spots": [
     {
       "id": "tehara-station",
@@ -9,12 +9,37 @@
       "category": "station",
       "lat": 35.02731,
       "lng": 135.99944,
-      "summary": "手原の旧東海道を歩くときの出発点。駅から街道へ向かうと、鉄道と街道の位置を地図で見比べられます。",
-      "description": "駅から旧東海道へ向かう道のりは、いまの交通と昔の街道を見比べる手がかりになります。駅舎を出たら、まず地図で線路と街道の向きを確かめてみましょう。古い地図に描かれた道筋と現代の通りを重ねると、歩く道の選び方も変わります。駅まわりの広い道路から街道へ入るときは、道幅や家並みの変化にも目を向けてみてください。",
+      "summary": "大正11年（1922）に開業したJR草津線の駅。地元の村々の請願で設けられ、平成3年（1991）開業の栗東駅よりも古い。",
+      "description": "JR草津線の石部駅と草津駅の間に、大正11年（1922）11月5日に開業した。大正8年（1919）に地元で手原駅創設期成会が発足し、翌年には治田・金勝・葉山・大宝の4村の村長の連名で、神戸鉄道局へ新しい駅の設置を請願している。期成会には、手原に生まれた郷土史家の里内勝治郎も加わっていた。東海道本線（琵琶湖線）の栗東駅の開業は平成3年（1991）で、手原駅のほうが古い。現在の橋上駅舎は平成16年（2004）の改築によるもので、『源平布引滝』で手孕伝説の舞台となる入母屋造の民家をイメージした外観が採用され、駅前には手孕伝説をモチーフにしたモニュメントも建てられた。駅の2階には栗東観光案内所がある。",
       "photos": [
-        { "src": "photos/tehara-station.svg", "caption": "駅舎のイメージ", "year": "昭和期（想定）", "credit": "ダミー画像" }
+        {
+          "src": "photos/tehara-station-2020.jpg",
+          "caption": "手原駅南口の橋上駅舎",
+          "year": "2020年8月撮影",
+          "credit": "撮影: 運動会プロテインパワー（縮小して掲載）",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tehara_station_south.jpg"
+        },
+        {
+          "src": "photos/tehara-station-2002.jpg",
+          "caption": "改築前の駅舎",
+          "year": "2002年5月撮影",
+          "credit": "撮影: Ambex2003（縮小して掲載）",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tehara_Station_in_2002.jpg"
+        }
       ],
-      "isDummy": true
+      "isDummy": false,
+      "sources": [
+        { "label": "栗東歴史民俗博物館「手原駅開業100周年記念展『街道から鉄道へ』」", "url": "https://www.city.ritto.lg.jp/hakubutsukan/sub533.html" },
+        { "label": "同 展示チラシ（PDF）", "url": "https://www.city.ritto.lg.jp/hakubutsukan/teharaeki_kaigyou_100.pdf" },
+        { "label": "同 出品資料目録（PDF）", "url": "https://www.city.ritto.lg.jp/hakubutsukan/teharaeki_kaigyou_100_mokuroku.pdf" },
+        { "label": "Wikipedia「手原駅」", "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%8E%9F%E9%A7%85" },
+        { "label": "Wikipedia「栗東駅」", "url": "https://ja.wikipedia.org/wiki/%E6%A0%97%E6%9D%B1%E9%A7%85" },
+        { "label": "栗東市観光協会 観光パンフレット（2025年版、PDF）", "url": "https://ritto-kanko.com/pamphlet/pamphlet_naka_2025.pdf" }
+      ]
     },
     {
       "id": "tehara-machinami",
@@ -23,12 +48,15 @@
       "category": "merchant",
       "lat": 35.0262,
       "lng": 135.9960,
-      "summary": "旧東海道に沿って続く手原の町並み。軒先や道の曲がり方に目を向けながら歩いてみましょう。",
-      "description": "街道沿いの商家では、通りに向いた間口が客を迎える場所になり、その奥に暮らしや仕事の空間が続くこともありました。手原の通りを歩くときは、道に面した戸口や軒の高さ、建物の並び方を眺めてみましょう。道幅が変わるところや脇道が分かれる角を古い地図と照らし合わせると、建物の姿が変わったあとにも残る街道筋をたどれます。",
-      "photos": [
-        { "src": "photos/tehara-machinami.svg", "caption": "街道沿いの家並みのイメージ", "year": "明治期（想定）", "credit": "ダミー画像" }
-      ],
-      "isDummy": true
+      "summary": "「手孕（てはらみ）伝説」に由来するとされる地名の町。国の登録有形文化財に登録された住宅が4件ある。",
+      "description": "手原の地名は、古くは「手孕村（てはらみむら）」と書かれ、女性が手を産んだなどと語られる「手孕伝説」に由来するとされる。この伝説は、街道が発達した江戸時代に全国に知られるようになり、名所図会などで紹介されたほか、人形浄瑠璃『源平布引滝』の題材にもなった。手原には、川崎睦男家住宅と川崎光雄家住宅（平成10年4月登録）、里内家住宅（同年9月登録）、猪飼家住宅の長屋門（平成30年登録）の4件の国の登録有形文化財があり、いずれも個人所有である。栗東市の文化財保存活用地域計画は、これらの住宅や稲荷神社、すずめ茶屋跡を、栗東の歴史文化の物語「東海道と中山道」を構成する要素に挙げている。",
+      "photos": [],
+      "isDummy": false,
+      "sources": [
+        { "label": "栗東歴史民俗博物館 手原駅開業100周年記念展チラシ（手孕伝説、PDF）", "url": "https://www.city.ritto.lg.jp/hakubutsukan/teharaeki_kaigyou_100.pdf" },
+        { "label": "栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" }
+      ]
     },
     {
       "id": "tehara-inari",
@@ -37,12 +65,15 @@
       "category": "shrine",
       "lat": 35.0262,
       "lng": 135.9978,
-      "summary": "手原の街道散策で立ち寄れる稲荷神社。通りと境内を結ぶ参道に注目してみましょう。",
-      "description": "稲荷信仰は、実りや商いを願う暮らしの中で各地に広がったとされます。街道の近くにある神社では、通りと参道のつながりを眺めると、日々の往来と祈りの場所がどう隣り合っていたかを思い描けます。鳥居のそばで振り返り、歩いてきた道と境内への入口を地図で確かめてみましょう。参道の向きは、街道から少し離れた道をたどる目印にもなります。",
-      "photos": [
-        { "src": "photos/tehara-inari.svg", "caption": "鳥居と参道のイメージ", "year": "明治期（想定）", "credit": "ダミー画像" }
-      ],
-      "isDummy": true
+      "summary": "倉稲魂命をまつる手原の稲荷神社。江戸時代には「傘松の宮」とも呼ばれた。",
+      "description": "祭神は倉稲魂命（うかのみたまのみこと）。滋賀県神社庁の資料によると、創祀の年代は不詳だが、社伝では寛元3年（1245）に馬渕広政が勧請したとされ、その子孫の手原氏も代々崇敬した。慶長17年（1612）に宮城丹波守豊盛が社殿を再建し、明治2年（1869）の改築を経て現在に至る。明治14年（1881）に村社となった。里中稲荷大明神や笠松の宮とも呼ばれ、『東海道名所記』には「傘松の宮」として記されている。境内には、寛延3年（1750）頃に選ばれた「栗太八景」のひとつ「手原行人」の漢詩碑がある。",
+      "photos": [],
+      "isDummy": false,
+      "sources": [
+        { "label": "滋賀県神社庁「稲荷神社（栗東市手原）」", "url": "https://www.shiga-jinjacho.jp/ycBBS/Board.cgi/02_jinja_db/db/ycDB_02jinja-pc-detail.html?mode:view=1&view:oid=374" },
+        { "label": "栗東市観光協会「栗東八景のご案内」", "url": "https://www.ritto-kanko.com/hakkei/" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" }
+      ]
     },
     {
       "id": "meridian-136",
@@ -51,39 +82,31 @@
       "category": "landmark",
       "lat": 35.0260,
       "lng": 136.0000,
-      "summary": "東経136度を示す標です。街道の足元と地図上の経線のつながりを感じられます。",
-      "description": "子午線は、同じ経度を持つ地点を南北に結ぶ線です。経線そのものは地面に見えませんが、標があることで、地図に引かれた線と歩いている場所を結びつけられます。街道をたどる途中で標に出会ったら、通りの向きと南北方向を見比べてみましょう。歴史地図と現代地図を切り替えながら、同じ地点の周囲にどんな道や目印が描かれているかを探すのも一案です。",
-      "photos": [
-        { "src": "photos/meridian-136.svg", "caption": "子午線を示す標のイメージ", "year": "昭和期（想定）", "credit": "ダミー画像" }
-      ],
-      "isDummy": true
+      "summary": "東経136度の経線（子午線）が手原を南北に通っていることを示す標。",
+      "description": "東経136度の経線は、手原駅（東経135度59分57秒付近）のすぐ東を南北に通り、手原三丁目と手原二丁目を横切っている。経線は地上に線が引かれているわけではないが、手原ではこの経線が通ることを示す標が設けられている。",
+      "photos": [],
+      "isDummy": false,
+      "sources": [
+        { "label": "国土地理院 地理院地図（経緯度・住所の確認）", "url": "https://maps.gsi.go.jp/" },
+        { "label": "Wikipedia「手原駅」（駅の座標）", "url": "https://ja.wikipedia.org/wiki/%E6%89%8B%E5%8E%9F%E9%A7%85" }
+      ]
     },
     {
       "id": "tehara-shoyu",
       "name": "手原醤油跡地",
       "kana": "てはらしょうゆあとち",
-      "category": "shop",
+      "category": "merchant",
       "lat": 35.0260,
       "lng": 136.0018,
-      "summary": "手原の街道沿いにある醤油の醸造跡地です。仕込みや商いが身近にあった通りの風景を想像できます。",
-      "description": "醤油造りの蔵では、仕込んだもろみを熟成させ、搾りや保管の作業を行います。街道沿いの醸造元を思い浮かべると、通りに面した店先と、奥に続く作業場や蔵という空間の使い方が見えてきます。跡地の周辺を歩くときは、道に向いた建物の入口や敷地の奥行きにも目を向けてみましょう。ものを造る場と客を迎える場が隣り合う、街道の商いの姿を想像できます。",
-      "photos": [
-        { "src": "photos/tehara-shoyu.svg", "caption": "醤油蔵のイメージ", "year": "明治期（想定）", "credit": "ダミー画像" }
-      ],
-      "isDummy": true,
-      "shop": {
-        "status": "preparing",
-        "hours": "10:00〜16:00（予定）",
-        "closedDays": "火曜・水曜（予定）",
-        "phone": "",
-        "url": "",
-        "note": "営業情報・商品はダミーです。正式な情報に差し替えてください。",
-        "products": [
-          { "name": "濃口醤油", "volume": "500ml", "price": 864, "description": "煮物や炒め物の味付けに使いやすい濃口醤油です。" },
-          { "name": "再仕込み醤油", "volume": "300ml", "price": 1080, "description": "旨みが濃く、刺身や冷ややっこのつけ醤油に向いています。" },
-          { "name": "醤油もろみ", "volume": "200g", "price": 648, "description": "野菜に添えたり、ご飯にのせたりして楽しめるもろみです。" }
-        ]
-      }
+      "summary": "かつて醤油を醸造・販売していた「手原醤油」の跡地。すでに廃業しており、現在は醤油を販売していない。",
+      "description": "手原で醤油を醸造し、販売していた「手原醤油」の跡地。すでに廃業しており、現在はここで醤油の製造や販売は行われていない。栗東市観光協会の資料にも、手原周辺の風景のひとつとして「手原醤油跡」の写真が掲載されている。跡地をどのように活用するかは、地域で模索されている段階である（東大FSチームの現地調査・聞き取りによる）。栗東市の文化財保存活用地域計画によると、栗東ではかつて酒や醤油なども盛んに生産されていた。",
+      "photos": [],
+      "isDummy": false,
+      "sources": [
+        { "label": "チーム調査メモ（東大FSチームの現地調査・聞き取り）", "url": "" },
+        { "label": "栗東市観光協会「国指定史跡を核とした地域一帯の歴史文化資産有効活用推進プロジェクト」（PDF）", "url": "https://www.u-tokyo.ac.jp/content/400284148.pdf" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" }
+      ]
     },
     {
       "id": "magari-jin",
@@ -92,12 +115,35 @@
       "category": "historic",
       "lat": 35.0247,
       "lng": 135.9920,
-      "summary": "上鈎の永正寺周辺に伝わる陣跡です。地図で街道と周辺の地形を見比べてみましょう。",
-      "description": "陣跡として伝わる場所を歩くときは、寺の周囲だけでなく、そこへ通じる道や地形にも目を向けてみましょう。一般に、往来を見通せる場所や複数の道が交わる場所は、人や物の動きを把握する手がかりになります。地図を見比べて、街道から境内へ近づく道筋や周辺の土地の広がりを確かめると、陣が置かれたと伝わる場所への理解が深まります。",
+      "summary": "室町幕府9代将軍・足利義尚が陣を置いた「鈎の陣」の跡と伝わる地。上鈎の永正寺はその有力な候補地のひとつ。",
+      "description": "長享元年（1487）、室町幕府9代将軍の足利義尚は近江守護の六角氏を討つため近江へ出陣し、はじめ東方山安養寺に陣所を構えたのち、鈎の真宝館に陣を移した。以後1年5か月にわたって鈎は「鈎御所」として政治の中心となり、幕府の武将や公家、守護大名の陣が置かれた。真宝館の場所は特定されていないが、上鈎の永正寺はその有力な候補のひとつで、永正寺は陣跡に建てられたとの説がある。永正寺などは昭和35年（1960）に市指定史跡「足利義尚公陣所跡」に指定された。永正寺の木造阿弥陀如来立像（鎌倉時代）も市指定文化財である。",
       "photos": [
-        { "src": "photos/magari-jin.svg", "caption": "寺とその周辺のイメージ", "year": "明治期（想定）", "credit": "ダミー画像" }
+        {
+          "src": "photos/magari-eishoji.jpg",
+          "caption": "永正寺の山門",
+          "year": "2026年9月撮影",
+          "credit": "撮影: Ohmishonin",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%88%8E%E3%81%AE%E9%99%A3%E8%B7%A1%E3%83%BB%E6%B0%B8%E6%AD%A3%E5%AF%BA.jpg"
+        },
+        {
+          "src": "photos/magari-dorui.jpg",
+          "caption": "鈎の陣跡の土塁と案内板",
+          "year": "2026年9月撮影",
+          "credit": "撮影: Ohmishonin",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%88%8E%E3%81%AE%E9%99%A3%E8%B7%A1%E3%83%BB%E5%9C%9F%E5%A1%81.jpg"
+        }
       ],
-      "isDummy": true
+      "isDummy": false,
+      "sources": [
+        { "label": "栗東市観光協会「鈎の陣跡・永正寺」", "url": "https://www.ritto-kanko.com/spot/detail/?id=8" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" },
+        { "label": "栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf" },
+        { "label": "Wikipedia「鈎の陣」", "url": "https://ja.wikipedia.org/wiki/%E9%88%8E%E3%81%AE%E9%99%A3" }
+      ]
     },
     {
       "id": "megawa-tateba",
@@ -106,12 +152,31 @@
       "category": "historic",
       "lat": 35.0168,
       "lng": 135.9832,
-      "summary": "旅人が足を休めたとされる目川の立場跡です。田楽茶屋の名は、街道沿いの食と休息を思わせます。",
-      "description": "立場は宿場と宿場の間で、旅人や荷を運ぶ人がひと息つく場所とされます。茶屋があれば、食事を取ったり、次の宿場までの道のりを確かめたりする場にもなりました。目川を訪れたら、手原からの道を地図でたどり、歩き続けた旅人がどこで腰を下ろしたくなるか考えてみましょう。田楽茶屋の名からは、街道の往来を支える食べ物や店先の風景も想像できます。",
+      "summary": "旅人の休憩所だった目川立場の跡。茶屋の名物「目川田楽」と菜飯は、近くの「田楽茶屋 ほっこり庵」で味わえる。",
+      "description": "東海道の石部宿と草津宿の間には、梅ノ木と目川の2つの立場（休憩所）があった。目川立場（現在の栗東市岡）には元伊勢屋・小島屋・京伊勢屋の3軒の茶屋が並び、季節の菜飯と、味噌をつけて焼いた豆腐田楽（目川田楽）を出していた。その様子は『伊勢参宮名所図会』や、文化14年（1817）刊の『東海道五十三駅名物合』に紹介され、田楽と菜飯のセットは各地で「目川」と呼ばれて売られた。岡の旧東海道沿いでは、NPO法人くらすむ滋賀が令和6年（2024）に「田楽茶屋 ほっこり庵」を復活させ、目川田楽と菜飯を出している。営業は毎週金曜・土曜（11:00〜15:00。2026年12月時点の公式サイトによる）。",
       "photos": [
-        { "src": "photos/megawa-tateba.svg", "caption": "街道沿いの茶屋のイメージ", "year": "明治期（想定）", "credit": "ダミー画像" }
+        {
+          "src": "photos/megawa-hiroshige-ishibe.jpg",
+          "caption": "歌川広重「東海道五拾三次 石部・目川ノ里」（保永堂版）",
+          "year": "江戸時代",
+          "credit": "国立国会図書館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDL1309889_%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E6%8B%BE%E4%B8%89%E6%AC%A1_%E7%9F%B3%E9%83%A8%E3%83%BB%E7%9B%AE%E5%B7%9D%E3%83%8E%E9%87%8C.jpg"
+        }
       ],
-      "isDummy": true
+      "isDummy": false,
+      "links": [
+        { "label": "田楽茶屋 ほっこり庵（NPO法人くらすむ滋賀 公式サイト・営業日）", "url": "https://kurasumu-shiga.org/hokkorian/" },
+        { "label": "田楽茶屋 ほっこり庵 公式Instagram（@hokko_rian）", "url": "https://www.instagram.com/hokko_rian/" }
+      ],
+      "sources": [
+        { "label": "広報りっとう 2024年12月号「田楽茶屋ほっこり庵」", "url": "https://www.city.ritto.lg.jp/koho/2412/121_6.html" },
+        { "label": "栗東市「栗東の郷土料理」", "url": "https://www.city.ritto.lg.jp/soshiki/kenkofukushi/kenko/gyoumu/syokuikusuisinnkeikaku/15801.html" },
+        { "label": "栗東歴史民俗博物館 特集展示「立場のにぎわい」", "url": "http://www.city.ritto.lg.jp/hakubutsukan/sub437.html" },
+        { "label": "NPO法人くらすむ滋賀「ほっこり庵」", "url": "https://kurasumu-shiga.org/hokkorian/" },
+        { "label": "栗東市観光協会「田楽茶屋 ほっこり庵」", "url": "https://www.ritto-kanko.com/spot/detail/?id=97" },
+        { "label": "栗東歴史民俗博物館 手原駅開業100周年記念展 出品資料目録（広重「石部 目川ノ里」、PDF）", "url": "https://www.city.ritto.lg.jp/hakubutsukan/teharaeki_kaigyou_100_mokuroku.pdf" }
+      ]
     },
     {
       "id": "wachusan",
@@ -120,12 +185,44 @@
       "category": "merchant",
       "lat": 35.0178,
       "lng": 136.0300,
-      "summary": "六地蔵にある旧商家です。街道を行き交う人と、道に面した店先との関わりを考えるきっかけになります。",
-      "description": "街道沿いの商家では、通りに面した表構えが旅人の目に触れる店先となり、奥には仕事や暮らしの場が続くこともありました。ここを訪れたら、街道から建物がどのように見えるか、歩く向きを変えながら眺めてみましょう。古い地図と現代の地図で手原から六地蔵までの道筋をたどると、旅の途中に商いの場がどのように並んでいたかを想像できます。",
+      "summary": "道中薬「和中散」の本舗だった商家。国の史跡・重要文化財・名勝で、明治天皇も休憩に立ち寄った。",
+      "description": "草津宿と石部宿の中間、梅ノ木立場（現在の六地蔵）で道中薬「和中散」を製造・販売した「ぜさい」の本舗。和中散は江戸時代に胃腸薬として全国に知られ、徳川家康の腹痛を治したと伝えられる。主屋は元禄年間（1688〜1704）の建築で、天保2年（1831）に新調された直径約4mの人車製薬機が残る。書院は大名や公卿が休む小休本陣も兼ね、明治初頭には明治天皇も御小休に立ち寄った。国の史跡（昭和24年）、重要文化財「大角家住宅」（昭和29年）、名勝「大角氏庭園」（平成13年）に指定されている。現在も大角家の住まいで、見学は予約制。春と秋の特別公開の期間中は予約なしで見学できる。",
       "photos": [
-        { "src": "photos/wachusan.svg", "caption": "街道沿いの旧商家のイメージ", "year": "明治期（想定）", "credit": "ダミー画像" }
+        {
+          "src": "photos/wachusan-tokaido.jpg",
+          "caption": "旧東海道に面した旧和中散本舗",
+          "year": "2026年9月撮影",
+          "credit": "撮影: Ohmishonin",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E5%92%8C%E4%B8%AD%E6%95%A3%E6%9C%AC%E8%88%97%E6%9D%B1%E6%B5%B7%E9%81%93.jpg"
+        },
+        {
+          "src": "photos/wachusan-meisho-zue.jpg",
+          "caption": "『東海道名所図会』の「梅木」。「ぜさい」の看板を掲げた和中散の店が描かれている",
+          "year": "寛政9年（1797）",
+          "credit": "『東海道名所図会』より",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wach%C3%BBsan_medicine_main_shop_in_Ritto_from_Tokaido-meisyo-zue.png"
+        }
       ],
-      "isDummy": true
+      "isDummy": false,
+      "links": [
+        { "label": "旧和中散本舗（栗東市観光協会・見学予約の連絡先）", "url": "https://www.ritto-kanko.com/spot/detail/?id=2" },
+        { "label": "栗東市観光協会 イベント情報（特別公開のお知らせ）", "url": "https://www.ritto-kanko.com/event/" },
+        { "label": "史跡旧和中散本舗（広報りっとう 2024年3月号）", "url": "https://www.city.ritto.lg.jp/koho/2403/031_1.html" }
+      ],
+      "sources": [
+        { "label": "広報りっとう 2024年3月号「史跡旧和中散本舗」", "url": "https://www.city.ritto.lg.jp/koho/2403/031_1.html" },
+        { "label": "広報りっとう 2019年5月号「旧和中散本舗特別公開」", "url": "https://www.city.ritto.lg.jp/koho/1905/051_1.html" },
+        { "label": "栗東市「史跡旧和中散本舗大角家住宅の人車製薬機が機械遺産に認定」", "url": "https://www.city.ritto.lg.jp/soshiki/kyoiku/sports_bunka/bunkazai/13762.html" },
+        { "label": "栗東市「史跡旧和中散本舗・名勝大角氏庭園保存活用計画」第1章（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/wachuusannkeikaku1shou.pdf" },
+        { "label": "栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf" },
+        { "label": "文化庁 国指定文化財等データベース「大角家住宅」", "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/102/1435" },
+        { "label": "栗東市観光協会「旧和中散本舗」", "url": "https://www.ritto-kanko.com/spot/detail/?id=2" },
+        { "label": "栗東市観光協会 旧和中散本舗 2026年春・秋特別公開チラシ（PDF）", "url": "https://ritto-kanko.com/pdf_save/69deef3fd28ab.pdf" },
+        { "label": "Wikipedia「旧和中散本舗」", "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%92%8C%E4%B8%AD%E6%95%A3%E6%9C%AC%E8%88%97" }
+      ]
     }
   ]
 }

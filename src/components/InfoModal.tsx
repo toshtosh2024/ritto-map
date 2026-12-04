@@ -62,7 +62,7 @@ export default function InfoModal({ onClose }: InfoModalProps) {
           <li><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院（地理院タイル）</a></li>
           <li><a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet</a></li>
         </ul>
-        <p>スポットの解説・写真・営業情報はダミーです</p>
+        <p>スポット写真の撮影者・ライセンス・出典は各写真の下に記載しています</p>
       </div>
     </dialog>
   )
