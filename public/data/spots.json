@@ -117,8 +117,8 @@
       "category": "historic",
       "lat": 35.02602,
       "lng": 135.98958,
-      "summary": "室町幕府9代将軍・足利義尚が陣を置いた「鈎の陣」の跡と伝わる地。上鈎の永正寺はその有力な候補地のひとつ。",
-      "description": "長享元年（1487）、室町幕府9代将軍の足利義尚は近江守護の六角氏を討つため近江へ出陣し、はじめ東方山安養寺に陣所を構えたのち、鈎の真宝館に陣を移した。以後1年5か月にわたって鈎は「鈎御所」として政治の中心となり、幕府の武将や公家、守護大名の陣が置かれた。真宝館の場所は特定されていないが、上鈎の永正寺はその有力な候補のひとつで、永正寺は陣跡に建てられたとの説がある。永正寺などは昭和35年（1960）に市指定史跡「足利義尚公陣所跡」に指定された。永正寺の木造阿弥陀如来立像（鎌倉時代）も市指定文化財である。",
+      "summary": "足利義尚が陣を置いた「鈎の陣」の跡と伝わる地。上鈎の永正寺は真宗大谷派の寺で、周囲に土塁が残る。",
+      "description": "長享元年（1487）、室町幕府9代将軍の足利義尚は六角氏を討つため近江に出陣し、鈎の真宝館に陣を移した。以後1年5か月にわたり、鈎は「鈎御所」として政治の中心となった。上鈎の永正寺は真宝館の有力な候補地で、寺の周囲に残る土塁などは昭和35年（1960）に市指定史跡「足利義尚公陣所跡」となった。ただし陣所の遺構かは諸説あり、のちの寺内村の痕跡とみる説もある。永正寺は真宗大谷派の寺院で、陣所が引き払われたあとの永正年間（1504〜21）に開かれた。本尊の木造阿弥陀如来立像は13世紀後半ごろの作とされ、市指定文化財。山門の左手には高さ1mほどの土塁が残る。手原駅から西へ徒歩約20分。",
       "photos": [
         {
           "src": "photos/magari-eishoji.jpg",
@@ -140,10 +140,15 @@
         }
       ],
       "isDummy": false,
+      "links": [
+        { "label": "鈎の陣跡・永正寺（栗東市観光協会）", "url": "https://www.ritto-kanko.com/spot/detail/?id=8" }
+      ],
       "sources": [
         { "label": "栗東市観光協会「鈎の陣跡・永正寺」", "url": "https://www.ritto-kanko.com/spot/detail/?id=8" },
         { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" },
         { "label": "栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf" },
+        { "label": "滋賀県文化財保護協会「新近江名所圖会 第306回 「鈎の陣所」跡と伝わる遺構―栗東市永正寺の土塁―」", "url": "https://www.shiga-bunkazai.jp/shigabun-shinbun/best-place-in-shiga/%E6%96%B0%E8%BF%91%E6%B1%9F%E5%90%8D%E6%89%80%E5%9C%96%E4%BC%9A-%E7%AC%AC306%E5%9B%9E%E3%80%80%E3%80%8C%E9%88%8E%E3%81%AE%E9%99%A3%E6%89%80%E3%80%8D%E8%B7%A1%E3%81%A8%E4%BC%9D%E3%82%8F%E3%82%8B/" },
+        { "label": "びわ湖ビジターズビューロー「鈎陣所跡（永正寺）」", "url": "https://www.biwako-visitors.jp/spot/detail/3690/" },
         { "label": "Wikipedia「鈎の陣」", "url": "https://ja.wikipedia.org/wiki/%E9%88%8E%E3%81%AE%E9%99%A3" }
       ]
     },
@@ -164,6 +169,112 @@
           "credit": "国立国会図書館所蔵",
           "license": "パブリックドメイン",
           "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDL1309889_%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E6%8B%BE%E4%B8%89%E6%AC%A1_%E7%9F%B3%E9%83%A8%E3%83%BB%E7%9B%AE%E5%B7%9D%E3%83%8E%E9%87%8C.jpg"
+        },
+        {
+          "src": "photos/megawa-isesangu-meisho-zue.jpg",
+          "caption": "『伊勢参宮名所図会』の「目川」。旅人でにぎわう茶店で田楽を焼く様子が描かれている",
+          "year": "寛政9年（1797）",
+          "credit": "『伊勢参宮名所図会』より",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mekawa_in_Ritto_from_Ise-sangu-meisyo-zue.png"
+        },
+        {
+          "src": "photos/megawa-tokaido-meisho-zue.jpg",
+          "caption": "『東海道名所図会』の「目川」。名物の菜飯と田楽を紹介する文が添えられている（見開きの左ページを切り出し）",
+          "year": "寛政9年（1797）",
+          "credit": "『東海道名所図会』より（早稲田大学所蔵）",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hiroshige-53-Stations-Hoeido-template-tokaido-meisho-zue-vl-1-Ishibe.jpg"
+        },
+        {
+          "src": "photos/megawa-gyosho-ishibe.jpg",
+          "caption": "歌川広重「東海道五十三次之内 石部」（行書東海道）",
+          "year": "天保12〜15年（1841〜44）頃",
+          "credit": "ボストン美術館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishibe_Gyosho_Tokaido.jpg"
+        },
+        {
+          "src": "photos/megawa-kyoka-ishibe.jpg",
+          "caption": "歌川広重「東海道五十三次 石部」（狂歌入東海道）",
+          "year": "天保9年（1838）頃",
+          "credit": "メトロポリタン美術館所蔵",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E7%9F%B3%E9%83%A8-Ishibe_MET_DP122880.jpg"
+        },
+        {
+          "src": "photos/megawa-reisho-ishibe.jpg",
+          "caption": "歌川広重「東海道 五十三次 石部」（隷書東海道）。石部の旅籠を描く",
+          "year": "弘化4〜嘉永5年（1847〜52）頃",
+          "credit": "ボストン美術館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ishibe_Reisho_Tokaido.jpg"
+        },
+        {
+          "src": "photos/megawa-meisho-zue-ishibe.jpg",
+          "caption": "歌川広重「五十三次名所図会 石部 旅舎泊客」",
+          "year": "安政2年（1855）",
+          "credit": "国立国会図書館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goj%C5%ABSanTsugi-MeishoZu%27e%2C_Ishibe_by_Hiroshige.jpg"
+        },
+        {
+          "src": "photos/megawa-rissho-ishibe.jpg",
+          "caption": "立祥「東海道五拾三駅 石部 春の景」",
+          "year": "刊行年不詳",
+          "credit": "国立国会図書館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDL1309445_%E7%9F%B3%E9%83%A8.jpg"
+        },
+        {
+          "src": "photos/megawa-yoshitoshi-ishibe.jpg",
+          "caption": "一魁斎芳年（月岡芳年）「東海道 石部」（東海道名所之内）",
+          "year": "文久3年（1863）",
+          "credit": "国立国会図書館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDL1309545_%E6%9D%B1%E6%B5%B7%E9%81%93_%E7%9F%B3%E9%83%A8.jpg"
+        },
+        {
+          "src": "photos/megawa-hoeido-kusatsu.jpg",
+          "caption": "歌川広重「東海道五拾三次 草津・名物立場」（保永堂版）。草津宿の立場",
+          "year": "江戸時代",
+          "credit": "国立国会図書館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDL1309871_%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E6%8B%BE%E4%B8%89%E6%AC%A1_%E8%8D%89%E6%B4%A5%E3%83%BB%E5%90%8D%E7%89%A9%E7%AB%8B%E5%A0%B4.jpg"
+        },
+        {
+          "src": "photos/megawa-kyoka-kusatsu.jpg",
+          "caption": "歌川広重「東海道五十三次 草津」（狂歌入東海道）。名物「うばがもち」の店先",
+          "year": "天保9年（1838）頃",
+          "credit": "メトロポリタン美術館所蔵",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E9%81%93%E4%BA%94%E5%8D%81%E4%B8%89%E6%AC%A1_%E8%8D%89%E6%B4%A5-Kusatsu_MET_DP122871.jpg"
+        },
+        {
+          "src": "photos/megawa-gyosho-kusatsu.jpg",
+          "caption": "歌川広重「東海道五十三次之内 草津」（行書東海道）",
+          "year": "天保12〜15年（1841〜44）頃",
+          "credit": "ボストン美術館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusatsu_Gyosho_Tokaido.jpg"
+        },
+        {
+          "src": "photos/megawa-reisho-kusatsu.jpg",
+          "caption": "歌川広重「東海道 五十三次 草津 矢ばせの渡口 琵琶湖風景」（隷書東海道）",
+          "year": "弘化4〜嘉永5年（1847〜52）頃",
+          "credit": "ボストン美術館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kusatsu_Reisho_Tokaido.jpg"
+        },
+        {
+          "src": "photos/megawa-meisho-zue-kusatsu.jpg",
+          "caption": "歌川広重「五十三次名所図会 草津 草津から矢はせは道の弓とつる」",
+          "year": "安政2年（1855）",
+          "credit": "国立国会図書館所蔵",
+          "license": "パブリックドメイン",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goj%C5%ABSanTsugi-MeishoZu%27e%2C_Kusatsu_by_Hiroshige.jpg"
         }
       ],
       "isDummy": false,
@@ -225,6 +336,113 @@
         { "label": "栗東市観光協会「旧和中散本舗」", "url": "https://www.ritto-kanko.com/spot/detail/?id=2" },
         { "label": "栗東市観光協会 旧和中散本舗 2026年春・秋特別公開チラシ（PDF）", "url": "https://ritto-kanko.com/pdf_save/69deef3fd28ab.pdf" },
         { "label": "Wikipedia「旧和中散本舗」", "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%92%8C%E4%B8%AD%E6%95%A3%E6%9C%AC%E8%88%97" }
+      ]
+    },
+    {
+      "id": "konshoji",
+      "name": "金勝寺",
+      "kana": "こんしょうじ",
+      "category": "historic",
+      "lat": 34.95616,
+      "lng": 136.03467,
+      "summary": "金勝山の山中にある古刹。奈良時代に良弁が開いたと伝わり、平安時代の仏像5体が国の重要文化財。",
+      "description": "金勝山（こんぜやま）の山中にある古刹。奈良時代に良弁が創建したとされ、平安時代初期に興福寺の僧・願安が国家鎮護の寺として伽藍を整えた。天長10年（833）には、官寺に次ぐ寺格をもつ定額寺となった。本尊の木造釈迦如来坐像、二月堂に安置される像高約3.6mの木造軍荼利明王立像、木造虚空蔵菩薩半跏像、木造毘沙門天立像、木造地蔵菩薩坐像の5体は、いずれも平安時代の作で国の重要文化財。このほか県や市の指定文化財も多く、市指定史跡「金勝寺遺跡」もある。11月の紅葉の時期にはライトアップが行われる。拝観は有料で、駐車場がある。",
+      "photos": [
+        {
+          "src": "photos/konshoji-hondo.jpg",
+          "caption": "金勝寺の本堂",
+          "year": "2021年4月撮影",
+          "credit": "撮影: 先従隗始",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konsh%C5%8Dzan_Konsh%C5%8D-ji_Temple_20210404_07.jpg"
+        },
+        {
+          "src": "photos/konshoji-niomon.jpg",
+          "caption": "二王門（山門）。左右に金剛力士像が立つ",
+          "year": "2021年4月撮影",
+          "credit": "撮影: 先従隗始",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konsh%C5%8Dzan_Konsh%C5%8D-ji_Temple_20210404_03.jpg"
+        },
+        {
+          "src": "photos/konshoji-nigatsudo.jpg",
+          "caption": "木造軍荼利明王立像を安置する二月堂",
+          "year": "2021年4月撮影",
+          "credit": "撮影: 先従隗始",
+          "license": "CC0 1.0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Konsh%C5%8Dzan_Konsh%C5%8D-ji_Temple_20210404_06.jpg"
+        }
+      ],
+      "isDummy": false,
+      "links": [
+        { "label": "金勝寺（栗東市観光協会・拝観料と問い合わせ先）", "url": "https://www.ritto-kanko.com/spot/detail/?id=4" }
+      ],
+      "sources": [
+        { "label": "栗東市観光協会「金勝寺」", "url": "https://www.ritto-kanko.com/spot/detail/?id=4" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" },
+        { "label": "栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf" },
+        { "label": "栗東市観光協会 観光パンフレット（2025年版、PDF）", "url": "https://ritto-kanko.com/pamphlet/pamphlet_naka_2025.pdf" },
+        { "label": "国土地理院 地理院地図「金勝寺」の注記（座標）", "url": "https://maps.gsi.go.jp/" }
+      ]
+    },
+    {
+      "id": "kubon-no-taki",
+      "name": "九品の滝",
+      "kana": "くぼんのたき",
+      "category": "landmark",
+      "lat": 34.97785,
+      "lng": 136.03365,
+      "summary": "3段に分かれて流れ落ちる、湖南地域最大といわれる滝。名は仏教の九品浄土にちなむ。",
+      "description": "栗東市井上にある滝。3段に分かれて流れ落ちるさまが、仏教でいう九品浄土を思わせることから、その名がついたといわれる。総高は約20m余り、渓流を含めた延長は約100mに及び、栗東市観光協会は湖南地域最大の滝と紹介している。金勝山の山腹に広がる「こんぜ天馬の森」の周りには金勝山ハイキングコースが延び、九品の滝は泣き地蔵や桜並木とともにその名所のひとつに挙げられている。栗東市の文化財保存活用地域計画でも、栗東らしさを伝える歴史文化要素のひとつに数えられている。滝の近くには駐車スペースがある。",
+      "photos": [],
+      "isDummy": false,
+      "links": [
+        { "label": "九品の滝（栗東市観光協会）", "url": "https://www.ritto-kanko.com/spot/detail/?id=15" }
+      ],
+      "sources": [
+        { "label": "栗東市観光協会「九品の滝」", "url": "https://www.ritto-kanko.com/spot/detail/?id=15" },
+        { "label": "栗東市観光協会 観光パンフレット（2025年版、PDF）", "url": "https://ritto-kanko.com/pamphlet/pamphlet_naka_2025.pdf" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" },
+        { "label": "国土地理院 地理院地図（穴口川の滝の地図記号の位置）", "url": "https://maps.gsi.go.jp/" }
+      ]
+    },
+    {
+      "id": "konze-sekibutsu",
+      "name": "金勝山の石仏（狛坂磨崖仏ほか）",
+      "kana": "こんぜやまのせきぶつ（こまさかまがいぶつほか）",
+      "category": "historic",
+      "lat": 34.95902,
+      "lng": 136.01094,
+      "summary": "金勝山中に点在する石仏。国史跡の狛坂磨崖仏は、古代屈指の磨崖仏とされる。",
+      "description": "金勝山の山中には、岩に刻まれた仏が点在する。代表的な狛坂磨崖仏（国史跡、昭和19年指定）は、狛坂寺跡にある高さ約6.3mの花崗岩に、説法印の如来と両脇侍を半肉彫りにしたもので、統一新羅の系譜を引く古代屈指の磨崖仏とされる。制作は奈良時代とも平安時代ともいわれ、近くからは飛鳥時代後半ごろの瓦も出土している。このほか鎌倉時代の石仏・小屋谷観音や、旧信楽道の難所に旅人の安全を祈って三体の如来像を刻んだと伝わる泣き地蔵がある。多くはハイキングコース沿いにあり、足場の悪い所もある。栗東歴史民俗博物館に狛坂磨崖仏の実物大の複製がある。",
+      "photos": [
+        {
+          "src": "photos/konze-komasaka.jpg",
+          "caption": "狛坂磨崖仏",
+          "year": "2014年5月撮影",
+          "credit": "撮影: Motokoka",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.ja",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komasaka_Magaibutsu-Buddha_figure_carved_on_a_rock_face_in_Ritto_city.jpg"
+        }
+      ],
+      "isDummy": false,
+      "links": [
+        { "label": "金勝山ハイキングコースのご案内（栗東市観光協会・ハイキングマップ）", "url": "https://www.ritto-kanko.com/konzeyama/" },
+        { "label": "狛坂磨崖仏（栗東市観光協会）", "url": "https://www.ritto-kanko.com/spot/detail/?id=5" },
+        { "label": "泣き地蔵（栗東市観光協会）", "url": "https://www.ritto-kanko.com/spot/detail/?id=79" }
+      ],
+      "sources": [
+        { "label": "栗東市観光協会「狛坂磨崖仏」", "url": "https://www.ritto-kanko.com/spot/detail/?id=5" },
+        { "label": "栗東市観光協会「泣き地蔵」", "url": "https://www.ritto-kanko.com/spot/detail/?id=79" },
+        { "label": "栗東市観光協会「金勝山ハイキングコースのご案内」", "url": "https://www.ritto-kanko.com/konzeyama/" },
+        { "label": "栗東市文化財保存活用地域計画 本編（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/chiikikeikaku.pdf" },
+        { "label": "栗東市「栗東市に所在する指定・選択・登録文化財件数一覧」（PDF）", "url": "https://www.city.ritto.lg.jp/material/files/group/55/shiteibunkazai251127.pdf" },
+        { "label": "栗東市観光協会 観光パンフレット（2025年版、PDF）", "url": "https://ritto-kanko.com/pamphlet/pamphlet_naka_2025.pdf" },
+        { "label": "国土地理院 地理院地図「狛坂磨崖仏」の注記（座標）", "url": "https://maps.gsi.go.jp/" }
       ]
     }
   ]
